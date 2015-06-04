@@ -10,6 +10,9 @@ Setting up PGP: http://lifehacker.com/how-to-encrypt-your-email-and-keep-your-co
 
 ### Advanced:
 CERT Advisories
+DefCon
+BlackHat Conference
+RSA Security Conference
 
 More links:
 https://docs.google.com/spreadsheets/d/1oUGv7fxdoiEvsZ8Z7U-PaujRUXeqYrm5yh5IHIYxxfk/edit
